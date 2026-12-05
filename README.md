@@ -8,8 +8,6 @@ I co-initiated the Godot implementation of Provenance in Games with Prof. Troy C
 
 **[Explore the case study](https://github.com/Davidlopes99/PinGODOT-Showcase)** · [Official UFF project](https://github.com/gems-uff/ping/tree/master/Godot) · [Merged contribution](https://github.com/gems-uff/ping/pull/6)
 
-<a href="https://github.com/Davidlopes99/PinGODOT-Showcase#real-example-and-validation"><img src="https://github.com/Davidlopes99/PinGODOT-Showcase/blob/main/demo-capture.png?raw=true" alt="PinGODOT coin-collector sample after one recorded coin collection" width="560"></a>
-
 ## Selected engineering projects
 
 - **Scientific and systems software** · [Geometric Modeler](https://github.com/Davidlopes99/Modelador_Geometrico) uses Python, PyQt5, and OpenGL for interactive geometry and JSON mesh export. The [Parallel Programming Lab](https://github.com/Davidlopes99/Laboratorio-de-Programacao-Paralela) covers OpenMP and MPI in C.
