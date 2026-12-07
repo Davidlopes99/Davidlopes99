@@ -1,10 +1,12 @@
 # David Lopes
 
-Computer Science at Universidade Federal Fluminense (UFF). I work on game development tools, scientific software, and web applications.
+I’m a software developer and recent Computer Science graduate from Universidade Federal Fluminense (UFF). I’m looking for junior software development roles, with a focus on backend and full-stack development.
+
+[Portfolio and case studies](https://davidlopes99.github.io/en/)
 
 ## Featured work · PinGODOT
 
-I co-initiated the Godot implementation of Provenance in Games with Prof. Troy Costa Kohwalter. It captures selected gameplay events and state changes, exports their relationships as JSON, and lets developers inspect the resulting graph in the Godot editor.
+During my undergraduate research at UFF, I co-initiated the Godot implementation of Provenance in Games with Prof. Troy Costa Kohwalter. It captures selected gameplay events and state changes, exports their relationships as JSON, and lets developers inspect the resulting graph in the Godot editor.
 
 **[Explore the case study](https://github.com/Davidlopes99/PinGODOT-Showcase)** · [Official UFF project](https://github.com/gems-uff/ping/tree/master/Godot) · [Merged contribution](https://github.com/gems-uff/ping/pull/6)
 
